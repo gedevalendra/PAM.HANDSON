@@ -90,7 +90,7 @@ fun Handson3Screen() {
             horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.Center
         ) {
-            Text("Gagal memuat data: ${currentState.message}")
+            Text("Gagal memuat data: ${currentState.pesanUntuk}")
             Button(
                 onClick = { scope.launch { holder.load() } },
                 modifier = Modifier.padding(top = 12.dp)
